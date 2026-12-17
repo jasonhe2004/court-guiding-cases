@@ -1,0 +1,1775 @@
+{
+  "pipeline_version": "2.0",
+  "generated_at": "2026-12-17T23:21:56+08:00",
+  "source": "中华人民共和国最高人民法院 - 指导案例",
+  "source_entry": "https://www.court.gov.cn/shenpan/gengduo/77.html",
+  "source_total_articles": 293,
+  "collect_mode": "full",
+  "new_items_this_run": 293,
+  "output_files": 293,
+  "yaml_front_matter_complete": 293,
+  "unique_content_hashes": 293,
+  "desensitized": false,
+  "case_names_preserved": true,
+  "total_chars": 794578,
+  "files": [
+    {
+      "file": "data/GC-279.md",
+      "case_number": "279",
+      "source_doc_id": "490521",
+      "word_count": 2917
+    },
+    {
+      "file": "data/GC-278.md",
+      "case_number": "278",
+      "source_doc_id": "490511",
+      "word_count": 2889
+    },
+    {
+      "file": "data/GC-277.md",
+      "case_number": "277",
+      "source_doc_id": "490501",
+      "word_count": 4708
+    },
+    {
+      "file": "data/GC-276.md",
+      "case_number": "276",
+      "source_doc_id": "490491",
+      "word_count": 4168
+    },
+    {
+      "file": "data/GC-275.md",
+      "case_number": "275",
+      "source_doc_id": "490481",
+      "word_count": 2541
+    },
+    {
+      "file": "data/GC-274.md",
+      "case_number": "274",
+      "source_doc_id": "490471",
+      "word_count": 1979
+    },
+    {
+      "file": "data/GC-273.md",
+      "case_number": "273",
+      "source_doc_id": "490461",
+      "word_count": 5046
+    },
+    {
+      "file": "data/GC-272.md",
+      "case_number": "272",
+      "source_doc_id": "489331",
+      "word_count": 2417
+    },
+    {
+      "file": "data/GC-271.md",
+      "case_number": "271",
+      "source_doc_id": "489321",
+      "word_count": 1951
+    },
+    {
+      "file": "data/GC-270.md",
+      "case_number": "270",
+      "source_doc_id": "489311",
+      "word_count": 2578
+    },
+    {
+      "file": "data/GC-269.md",
+      "case_number": "269",
+      "source_doc_id": "489301",
+      "word_count": 1890
+    },
+    {
+      "file": "data/GC-268.md",
+      "case_number": "268",
+      "source_doc_id": "489291",
+      "word_count": 2305
+    },
+    {
+      "file": "data/GC-267.md",
+      "case_number": "267",
+      "source_doc_id": "474501",
+      "word_count": 1962
+    },
+    {
+      "file": "data/GC-266.md",
+      "case_number": "266",
+      "source_doc_id": "474491",
+      "word_count": 2727
+    },
+    {
+      "file": "data/GC-265.md",
+      "case_number": "265",
+      "source_doc_id": "474481",
+      "word_count": 2887
+    },
+    {
+      "file": "data/GC-264.md",
+      "case_number": "264",
+      "source_doc_id": "474471",
+      "word_count": 2943
+    },
+    {
+      "file": "data/GC-263.md",
+      "case_number": "263",
+      "source_doc_id": "474461",
+      "word_count": 2235
+    },
+    {
+      "file": "data/GC-262.md",
+      "case_number": "262",
+      "source_doc_id": "474451",
+      "word_count": 2429
+    },
+    {
+      "file": "data/GC-261.md",
+      "case_number": "261",
+      "source_doc_id": "466301",
+      "word_count": 2481
+    },
+    {
+      "file": "data/GC-260.md",
+      "case_number": "260",
+      "source_doc_id": "466291",
+      "word_count": 3416
+    },
+    {
+      "file": "data/GC-259.md",
+      "case_number": "259",
+      "source_doc_id": "466281",
+      "word_count": 2785
+    },
+    {
+      "file": "data/GC-258.md",
+      "case_number": "258",
+      "source_doc_id": "466271",
+      "word_count": 3073
+    },
+    {
+      "file": "data/GC-257.md",
+      "case_number": "257",
+      "source_doc_id": "466261",
+      "word_count": 3402
+    },
+    {
+      "file": "data/GC-256.md",
+      "case_number": "256",
+      "source_doc_id": "461441",
+      "word_count": 1838
+    },
+    {
+      "file": "data/GC-255.md",
+      "case_number": "255",
+      "source_doc_id": "461431",
+      "word_count": 1614
+    },
+    {
+      "file": "data/GC-254.md",
+      "case_number": "254",
+      "source_doc_id": "461421",
+      "word_count": 1764
+    },
+    {
+      "file": "data/GC-253.md",
+      "case_number": "253",
+      "source_doc_id": "461411",
+      "word_count": 2051
+    },
+    {
+      "file": "data/GC-252.md",
+      "case_number": "252",
+      "source_doc_id": "461401",
+      "word_count": 2033
+    },
+    {
+      "file": "data/GC-251.md",
+      "case_number": "251",
+      "source_doc_id": "461391",
+      "word_count": 2553
+    },
+    {
+      "file": "data/GC-250.md",
+      "case_number": "250",
+      "source_doc_id": "459221",
+      "word_count": 2848
+    },
+    {
+      "file": "data/GC-249.md",
+      "case_number": "249",
+      "source_doc_id": "459211",
+      "word_count": 2499
+    },
+    {
+      "file": "data/GC-248.md",
+      "case_number": "248",
+      "source_doc_id": "459201",
+      "word_count": 2498
+    },
+    {
+      "file": "data/GC-247.md",
+      "case_number": "247",
+      "source_doc_id": "450991",
+      "word_count": 1611
+    },
+    {
+      "file": "data/GC-246.md",
+      "case_number": "246",
+      "source_doc_id": "450981",
+      "word_count": 1777
+    },
+    {
+      "file": "data/GC-245.md",
+      "case_number": "245",
+      "source_doc_id": "450971",
+      "word_count": 1696
+    },
+    {
+      "file": "data/GC-244.md",
+      "case_number": "244",
+      "source_doc_id": "450961",
+      "word_count": 2477
+    },
+    {
+      "file": "data/GC-243.md",
+      "case_number": "243",
+      "source_doc_id": "450951",
+      "word_count": 1654
+    },
+    {
+      "file": "data/GC-242.md",
+      "case_number": "242",
+      "source_doc_id": "450941",
+      "word_count": 1640
+    },
+    {
+      "file": "data/GC-241.md",
+      "case_number": "241",
+      "source_doc_id": "450931",
+      "word_count": 1882
+    },
+    {
+      "file": "data/GC-240.md",
+      "case_number": "240",
+      "source_doc_id": "450751",
+      "word_count": 2176
+    },
+    {
+      "file": "data/GC-239.md",
+      "case_number": "239",
+      "source_doc_id": "450741",
+      "word_count": 1848
+    },
+    {
+      "file": "data/GC-238.md",
+      "case_number": "238",
+      "source_doc_id": "450731",
+      "word_count": 2604
+    },
+    {
+      "file": "data/GC-237.md",
+      "case_number": "237",
+      "source_doc_id": "450721",
+      "word_count": 2427
+    },
+    {
+      "file": "data/GC-236.md",
+      "case_number": "236",
+      "source_doc_id": "448661",
+      "word_count": 1509
+    },
+    {
+      "file": "data/GC-235.md",
+      "case_number": "235",
+      "source_doc_id": "448651",
+      "word_count": 2214
+    },
+    {
+      "file": "data/GC-234.md",
+      "case_number": "234",
+      "source_doc_id": "448641",
+      "word_count": 2283
+    },
+    {
+      "file": "data/GC-233.md",
+      "case_number": "233",
+      "source_doc_id": "448631",
+      "word_count": 3237
+    },
+    {
+      "file": "data/GC-232.md",
+      "case_number": "232",
+      "source_doc_id": "448621",
+      "word_count": 3266
+    },
+    {
+      "file": "data/GC-231.md",
+      "case_number": "231",
+      "source_doc_id": "448611",
+      "word_count": 2133
+    },
+    {
+      "file": "data/GC-230.md",
+      "case_number": "230",
+      "source_doc_id": "448601",
+      "word_count": 2215
+    },
+    {
+      "file": "data/GC-229.md",
+      "case_number": "229",
+      "source_doc_id": "433821",
+      "word_count": 904
+    },
+    {
+      "file": "data/GC-228.md",
+      "case_number": "228",
+      "source_doc_id": "433811",
+      "word_count": 1509
+    },
+    {
+      "file": "data/GC-227.md",
+      "case_number": "227",
+      "source_doc_id": "433801",
+      "word_count": 2570
+    },
+    {
+      "file": "data/GC-226.md",
+      "case_number": "226",
+      "source_doc_id": "433791",
+      "word_count": 2358
+    },
+    {
+      "file": "data/GC-225.md",
+      "case_number": "225",
+      "source_doc_id": "433781",
+      "word_count": 2186
+    },
+    {
+      "file": "data/GC-224.md",
+      "case_number": "224",
+      "source_doc_id": "421202",
+      "word_count": 1526
+    },
+    {
+      "file": "data/GC-223.md",
+      "case_number": "223",
+      "source_doc_id": "421192",
+      "word_count": 1569
+    },
+    {
+      "file": "data/GC-222.md",
+      "case_number": "222",
+      "source_doc_id": "421182",
+      "word_count": 2485
+    },
+    {
+      "file": "data/GC-221.md",
+      "case_number": "221",
+      "source_doc_id": "421172",
+      "word_count": 2901
+    },
+    {
+      "file": "data/GC-220.md",
+      "case_number": "220",
+      "source_doc_id": "421162",
+      "word_count": 5471
+    },
+    {
+      "file": "data/GC-219.md",
+      "case_number": "219",
+      "source_doc_id": "421152",
+      "word_count": 4463
+    },
+    {
+      "file": "data/GC-218.md",
+      "case_number": "218",
+      "source_doc_id": "421142",
+      "word_count": 3126
+    },
+    {
+      "file": "data/GC-217.md",
+      "case_number": "217",
+      "source_doc_id": "421132",
+      "word_count": 4770
+    },
+    {
+      "file": "data/GC-216.md",
+      "case_number": "216",
+      "source_doc_id": "418272",
+      "word_count": 2366
+    },
+    {
+      "file": "data/GC-215.md",
+      "case_number": "215",
+      "source_doc_id": "418262",
+      "word_count": 2186
+    },
+    {
+      "file": "data/GC-214.md",
+      "case_number": "214",
+      "source_doc_id": "418252",
+      "word_count": 3152
+    },
+    {
+      "file": "data/GC-213.md",
+      "case_number": "213",
+      "source_doc_id": "418242",
+      "word_count": 3214
+    },
+    {
+      "file": "data/GC-212.md",
+      "case_number": "212",
+      "source_doc_id": "418222",
+      "word_count": 2530
+    },
+    {
+      "file": "data/GC-211.md",
+      "case_number": "211",
+      "source_doc_id": "386221",
+      "word_count": 3142
+    },
+    {
+      "file": "data/GC-210.md",
+      "case_number": "210",
+      "source_doc_id": "386211",
+      "word_count": 3061
+    },
+    {
+      "file": "data/GC-209.md",
+      "case_number": "209",
+      "source_doc_id": "386201",
+      "word_count": 1653
+    },
+    {
+      "file": "data/GC-208.md",
+      "case_number": "208",
+      "source_doc_id": "386191",
+      "word_count": 3746
+    },
+    {
+      "file": "data/GC-207.md",
+      "case_number": "207",
+      "source_doc_id": "386181",
+      "word_count": 3260
+    },
+    {
+      "file": "data/GC-206.md",
+      "case_number": "206",
+      "source_doc_id": "386171",
+      "word_count": 2962
+    },
+    {
+      "file": "data/GC-205.md",
+      "case_number": "205",
+      "source_doc_id": "386161",
+      "word_count": 1886
+    },
+    {
+      "file": "data/GC-204.md",
+      "case_number": "204",
+      "source_doc_id": "386151",
+      "word_count": 3129
+    },
+    {
+      "file": "data/GC-203.md",
+      "case_number": "203",
+      "source_doc_id": "386141",
+      "word_count": 4134
+    },
+    {
+      "file": "data/GC-202.md",
+      "case_number": "202",
+      "source_doc_id": "386131",
+      "word_count": 2440
+    },
+    {
+      "file": "data/GC-201.md",
+      "case_number": "201",
+      "source_doc_id": "384791",
+      "word_count": 3044
+    },
+    {
+      "file": "data/GC-200.md",
+      "case_number": "200",
+      "source_doc_id": "384781",
+      "word_count": 2185
+    },
+    {
+      "file": "data/GC-199.md",
+      "case_number": "199",
+      "source_doc_id": "384771",
+      "word_count": 1340
+    },
+    {
+      "file": "data/GC-198.md",
+      "case_number": "198",
+      "source_doc_id": "384761",
+      "word_count": 1743
+    },
+    {
+      "file": "data/GC-197.md",
+      "case_number": "197",
+      "source_doc_id": "384751",
+      "word_count": 1551
+    },
+    {
+      "file": "data/GC-196.md",
+      "case_number": "196",
+      "source_doc_id": "384741",
+      "word_count": 4371
+    },
+    {
+      "file": "data/GC-195.md",
+      "case_number": "195",
+      "source_doc_id": "384441",
+      "word_count": 2230
+    },
+    {
+      "file": "data/GC-194.md",
+      "case_number": "194",
+      "source_doc_id": "384431",
+      "word_count": 2359
+    },
+    {
+      "file": "data/GC-193.md",
+      "case_number": "193",
+      "source_doc_id": "384421",
+      "word_count": 2389
+    },
+    {
+      "file": "data/GC-192.md",
+      "case_number": "192",
+      "source_doc_id": "384411",
+      "word_count": 2603
+    },
+    {
+      "file": "data/GC-191.md",
+      "case_number": "191",
+      "source_doc_id": "382501",
+      "word_count": 3083
+    },
+    {
+      "file": "data/GC-190.md",
+      "case_number": "190",
+      "source_doc_id": "382491",
+      "word_count": 3625
+    },
+    {
+      "file": "data/GC-189.md",
+      "case_number": "189",
+      "source_doc_id": "382481",
+      "word_count": 2428
+    },
+    {
+      "file": "data/GC-188.md",
+      "case_number": "188",
+      "source_doc_id": "382231",
+      "word_count": 1231
+    },
+    {
+      "file": "data/GC-187.md",
+      "case_number": "187",
+      "source_doc_id": "382221",
+      "word_count": 2398
+    },
+    {
+      "file": "data/GC-186.md",
+      "case_number": "186",
+      "source_doc_id": "382211",
+      "word_count": 4821
+    },
+    {
+      "file": "data/GC-185.md",
+      "case_number": "185",
+      "source_doc_id": "364691",
+      "word_count": 2112
+    },
+    {
+      "file": "data/GC-184.md",
+      "case_number": "184",
+      "source_doc_id": "364681",
+      "word_count": 2502
+    },
+    {
+      "file": "data/GC-183.md",
+      "case_number": "183",
+      "source_doc_id": "364671",
+      "word_count": 1706
+    },
+    {
+      "file": "data/GC-182.md",
+      "case_number": "182",
+      "source_doc_id": "364661",
+      "word_count": 2330
+    },
+    {
+      "file": "data/GC-181.md",
+      "case_number": "181",
+      "source_doc_id": "364651",
+      "word_count": 2925
+    },
+    {
+      "file": "data/GC-180.md",
+      "case_number": "180",
+      "source_doc_id": "364641",
+      "word_count": 2674
+    },
+    {
+      "file": "data/GC-179.md",
+      "case_number": "179",
+      "source_doc_id": "364631",
+      "word_count": 2220
+    },
+    {
+      "file": "data/GC-178.md",
+      "case_number": "178",
+      "source_doc_id": "334741",
+      "word_count": 2659
+    },
+    {
+      "file": "data/GC-177.md",
+      "case_number": "177",
+      "source_doc_id": "334731",
+      "word_count": 2041
+    },
+    {
+      "file": "data/GC-176.md",
+      "case_number": "176",
+      "source_doc_id": "334721",
+      "word_count": 2203
+    },
+    {
+      "file": "data/GC-175.md",
+      "case_number": "175",
+      "source_doc_id": "334711",
+      "word_count": 2724
+    },
+    {
+      "file": "data/GC-174.md",
+      "case_number": "174",
+      "source_doc_id": "334701",
+      "word_count": 3214
+    },
+    {
+      "file": "data/GC-173.md",
+      "case_number": "173",
+      "source_doc_id": "334691",
+      "word_count": 3288
+    },
+    {
+      "file": "data/GC-172.md",
+      "case_number": "172",
+      "source_doc_id": "334681",
+      "word_count": 2025
+    },
+    {
+      "file": "data/GC-171.md",
+      "case_number": "171",
+      "source_doc_id": "331221",
+      "word_count": 2438
+    },
+    {
+      "file": "data/GC-170.md",
+      "case_number": "170",
+      "source_doc_id": "331211",
+      "word_count": 3914
+    },
+    {
+      "file": "data/GC-169.md",
+      "case_number": "169",
+      "source_doc_id": "331201",
+      "word_count": 2408
+    },
+    {
+      "file": "data/GC-168.md",
+      "case_number": "168",
+      "source_doc_id": "331191",
+      "word_count": 5126
+    },
+    {
+      "file": "data/GC-167.md",
+      "case_number": "167",
+      "source_doc_id": "331181",
+      "word_count": 2529
+    },
+    {
+      "file": "data/GC-166.md",
+      "case_number": "166",
+      "source_doc_id": "331171",
+      "word_count": 1934
+    },
+    {
+      "file": "data/GC-165.md",
+      "case_number": "165",
+      "source_doc_id": "325591",
+      "word_count": 2411
+    },
+    {
+      "file": "data/GC-164.md",
+      "case_number": "164",
+      "source_doc_id": "325581",
+      "word_count": 3293
+    },
+    {
+      "file": "data/GC-163.md",
+      "case_number": "163",
+      "source_doc_id": "325571",
+      "word_count": 4929
+    },
+    {
+      "file": "data/GC-162.md",
+      "case_number": "162",
+      "source_doc_id": "316261",
+      "word_count": 3053
+    },
+    {
+      "file": "data/GC-161.md",
+      "case_number": "161",
+      "source_doc_id": "316251",
+      "word_count": 5172
+    },
+    {
+      "file": "data/GC-160.md",
+      "case_number": "160",
+      "source_doc_id": "316241",
+      "word_count": 2653
+    },
+    {
+      "file": "data/GC-159.md",
+      "case_number": "159",
+      "source_doc_id": "316231",
+      "word_count": 4031
+    },
+    {
+      "file": "data/GC-158.md",
+      "case_number": "158",
+      "source_doc_id": "316221",
+      "word_count": 4874
+    },
+    {
+      "file": "data/GC-157.md",
+      "case_number": "157",
+      "source_doc_id": "316211",
+      "word_count": 3367
+    },
+    {
+      "file": "data/GC-156.md",
+      "case_number": "156",
+      "source_doc_id": "288671",
+      "word_count": 1687
+    },
+    {
+      "file": "data/GC-155.md",
+      "case_number": "155",
+      "source_doc_id": "288661",
+      "word_count": 2026
+    },
+    {
+      "file": "data/GC-154.md",
+      "case_number": "154",
+      "source_doc_id": "288651",
+      "word_count": 2687
+    },
+    {
+      "file": "data/GC-153.md",
+      "case_number": "153",
+      "source_doc_id": "288641",
+      "word_count": 2105
+    },
+    {
+      "file": "data/GC-152.md",
+      "case_number": "152",
+      "source_doc_id": "288631",
+      "word_count": 2598
+    },
+    {
+      "file": "data/GC-151.md",
+      "case_number": "151",
+      "source_doc_id": "288621",
+      "word_count": 2296
+    },
+    {
+      "file": "data/GC-150.md",
+      "case_number": "150",
+      "source_doc_id": "288611",
+      "word_count": 1910
+    },
+    {
+      "file": "data/GC-149.md",
+      "case_number": "149",
+      "source_doc_id": "288601",
+      "word_count": 1514
+    },
+    {
+      "file": "data/GC-148.md",
+      "case_number": "148",
+      "source_doc_id": "288591",
+      "word_count": 2472
+    },
+    {
+      "file": "data/GC-147.md",
+      "case_number": "147",
+      "source_doc_id": "283911",
+      "word_count": 2973
+    },
+    {
+      "file": "data/GC-146.md",
+      "case_number": "146",
+      "source_doc_id": "283901",
+      "word_count": 2408
+    },
+    {
+      "file": "data/GC-145.md",
+      "case_number": "145",
+      "source_doc_id": "283891",
+      "word_count": 1734
+    },
+    {
+      "file": "data/GC-144.md",
+      "case_number": "144",
+      "source_doc_id": "283881",
+      "word_count": 1942
+    },
+    {
+      "file": "data/GC-143.md",
+      "case_number": "143",
+      "source_doc_id": "263601",
+      "word_count": 3151
+    },
+    {
+      "file": "data/GC-142.md",
+      "case_number": "142",
+      "source_doc_id": "263591",
+      "word_count": 2259
+    },
+    {
+      "file": "data/GC-141.md",
+      "case_number": "141",
+      "source_doc_id": "263581",
+      "word_count": 2194
+    },
+    {
+      "file": "data/GC-140.md",
+      "case_number": "140",
+      "source_doc_id": "263571",
+      "word_count": 2043
+    },
+    {
+      "file": "data/GC-139.md",
+      "case_number": "139",
+      "source_doc_id": "217011",
+      "word_count": 1997
+    },
+    {
+      "file": "data/GC-138.md",
+      "case_number": "138",
+      "source_doc_id": "217001",
+      "word_count": 1185
+    },
+    {
+      "file": "data/GC-137.md",
+      "case_number": "137",
+      "source_doc_id": "216991",
+      "word_count": 2046
+    },
+    {
+      "file": "data/GC-136.md",
+      "case_number": "136",
+      "source_doc_id": "216981",
+      "word_count": 1770
+    },
+    {
+      "file": "data/GC-135.md",
+      "case_number": "135",
+      "source_doc_id": "216971",
+      "word_count": 3668
+    },
+    {
+      "file": "data/GC-134.md",
+      "case_number": "134",
+      "source_doc_id": "216961",
+      "word_count": 4061
+    },
+    {
+      "file": "data/GC-133.md",
+      "case_number": "133",
+      "source_doc_id": "216951",
+      "word_count": 5233
+    },
+    {
+      "file": "data/GC-132.md",
+      "case_number": "132",
+      "source_doc_id": "216941",
+      "word_count": 2768
+    },
+    {
+      "file": "data/GC-131.md",
+      "case_number": "131",
+      "source_doc_id": "216931",
+      "word_count": 2791
+    },
+    {
+      "file": "data/GC-130.md",
+      "case_number": "130",
+      "source_doc_id": "216921",
+      "word_count": 6235
+    },
+    {
+      "file": "data/GC-129.md",
+      "case_number": "129",
+      "source_doc_id": "216911",
+      "word_count": 2018
+    },
+    {
+      "file": "data/GC-128.md",
+      "case_number": "128",
+      "source_doc_id": "216901",
+      "word_count": 4002
+    },
+    {
+      "file": "data/GC-127.md",
+      "case_number": "127",
+      "source_doc_id": "216891",
+      "word_count": 4072
+    },
+    {
+      "file": "data/GC-126.md",
+      "case_number": "126",
+      "source_doc_id": "216881",
+      "word_count": 3765
+    },
+    {
+      "file": "data/GC-125.md",
+      "case_number": "125",
+      "source_doc_id": "216871",
+      "word_count": 1921
+    },
+    {
+      "file": "data/GC-124.md",
+      "case_number": "124",
+      "source_doc_id": "216861",
+      "word_count": 4635
+    },
+    {
+      "file": "data/GC-123.md",
+      "case_number": "123",
+      "source_doc_id": "216851",
+      "word_count": 3227
+    },
+    {
+      "file": "data/GC-122.md",
+      "case_number": "122",
+      "source_doc_id": "216841",
+      "word_count": 1621
+    },
+    {
+      "file": "data/GC-121.md",
+      "case_number": "121",
+      "source_doc_id": "216831",
+      "word_count": 1923
+    },
+    {
+      "file": "data/GC-120.md",
+      "case_number": "120",
+      "source_doc_id": "216821",
+      "word_count": 1736
+    },
+    {
+      "file": "data/GC-119.md",
+      "case_number": "119",
+      "source_doc_id": "216811",
+      "word_count": 2702
+    },
+    {
+      "file": "data/GC-118.md",
+      "case_number": "118",
+      "source_doc_id": "216801",
+      "word_count": 5527
+    },
+    {
+      "file": "data/GC-117.md",
+      "case_number": "117",
+      "source_doc_id": "216791",
+      "word_count": 2131
+    },
+    {
+      "file": "data/GC-116.md",
+      "case_number": "116",
+      "source_doc_id": "216781",
+      "word_count": 3389
+    },
+    {
+      "file": "data/GC-115.md",
+      "case_number": "115",
+      "source_doc_id": "216771",
+      "word_count": 2746
+    },
+    {
+      "file": "data/GC-114.md",
+      "case_number": "114",
+      "source_doc_id": "216761",
+      "word_count": 2704
+    },
+    {
+      "file": "data/GC-113.md",
+      "case_number": "113",
+      "source_doc_id": "216751",
+      "word_count": 4637
+    },
+    {
+      "file": "data/GC-112.md",
+      "case_number": "112",
+      "source_doc_id": "143422",
+      "word_count": 2346
+    },
+    {
+      "file": "data/GC-111.md",
+      "case_number": "111",
+      "source_doc_id": "143412",
+      "word_count": 1951
+    },
+    {
+      "file": "data/GC-110.md",
+      "case_number": "110",
+      "source_doc_id": "143402",
+      "word_count": 3084
+    },
+    {
+      "file": "data/GC-109.md",
+      "case_number": "109",
+      "source_doc_id": "143392",
+      "word_count": 6292
+    },
+    {
+      "file": "data/GC-108.md",
+      "case_number": "108",
+      "source_doc_id": "143382",
+      "word_count": 2718
+    },
+    {
+      "file": "data/GC-107.md",
+      "case_number": "107",
+      "source_doc_id": "143372",
+      "word_count": 2891
+    },
+    {
+      "file": "data/GC-106.md",
+      "case_number": "106",
+      "source_doc_id": "137111",
+      "word_count": 1398
+    },
+    {
+      "file": "data/GC-105.md",
+      "case_number": "105",
+      "source_doc_id": "137101",
+      "word_count": 1369
+    },
+    {
+      "file": "data/GC-104.md",
+      "case_number": "104",
+      "source_doc_id": "137091",
+      "word_count": 2737
+    },
+    {
+      "file": "data/GC-103.md",
+      "case_number": "103",
+      "source_doc_id": "137081",
+      "word_count": 2283
+    },
+    {
+      "file": "data/GC-102.md",
+      "case_number": "102",
+      "source_doc_id": "137071",
+      "word_count": 1438
+    },
+    {
+      "file": "data/GC-101.md",
+      "case_number": "101",
+      "source_doc_id": "136401",
+      "word_count": 2588
+    },
+    {
+      "file": "data/GC-100.md",
+      "case_number": "100",
+      "source_doc_id": "136391",
+      "word_count": 3180
+    },
+    {
+      "file": "data/GC-99.md",
+      "case_number": "99",
+      "source_doc_id": "136381",
+      "word_count": 2642
+    },
+    {
+      "file": "data/GC-98.md",
+      "case_number": "98",
+      "source_doc_id": "136371",
+      "word_count": 2629
+    },
+    {
+      "file": "data/GC-97.md",
+      "case_number": "97",
+      "source_doc_id": "136361",
+      "word_count": 1721
+    },
+    {
+      "file": "data/GC-96.md",
+      "case_number": "96",
+      "source_doc_id": "104292",
+      "word_count": 2517
+    },
+    {
+      "file": "data/GC-95.md",
+      "case_number": "95",
+      "source_doc_id": "104282",
+      "word_count": 3231
+    },
+    {
+      "file": "data/GC-94.md",
+      "case_number": "94",
+      "source_doc_id": "104272",
+      "word_count": 1784
+    },
+    {
+      "file": "data/GC-93.md",
+      "case_number": "93",
+      "source_doc_id": "104262",
+      "word_count": 5982
+    },
+    {
+      "file": "data/GC-92.md",
+      "case_number": "92",
+      "source_doc_id": "74142",
+      "word_count": 2469
+    },
+    {
+      "file": "data/GC-91.md",
+      "case_number": "91",
+      "source_doc_id": "74132",
+      "word_count": 1981
+    },
+    {
+      "file": "data/GC-90.md",
+      "case_number": "90",
+      "source_doc_id": "74122",
+      "word_count": 1899
+    },
+    {
+      "file": "data/GC-89.md",
+      "case_number": "89",
+      "source_doc_id": "74112",
+      "word_count": 2843
+    },
+    {
+      "file": "data/GC-88.md",
+      "case_number": "88",
+      "source_doc_id": "74102",
+      "word_count": 3045
+    },
+    {
+      "file": "data/GC-87.md",
+      "case_number": "87",
+      "source_doc_id": "37702",
+      "word_count": 1847
+    },
+    {
+      "file": "data/GC-86.md",
+      "case_number": "86",
+      "source_doc_id": "37692",
+      "word_count": 3641
+    },
+    {
+      "file": "data/GC-85.md",
+      "case_number": "85",
+      "source_doc_id": "37682",
+      "word_count": 6218
+    },
+    {
+      "file": "data/GC-84.md",
+      "case_number": "84",
+      "source_doc_id": "37672",
+      "word_count": 8396
+    },
+    {
+      "file": "data/GC-83.md",
+      "case_number": "83",
+      "source_doc_id": "37662",
+      "word_count": 4730
+    },
+    {
+      "file": "data/GC-82.md",
+      "case_number": "82",
+      "source_doc_id": "37652",
+      "word_count": 2655
+    },
+    {
+      "file": "data/GC-81.md",
+      "case_number": "81",
+      "source_doc_id": "37642",
+      "word_count": 4269
+    },
+    {
+      "file": "data/GC-80.md",
+      "case_number": "80",
+      "source_doc_id": "37632",
+      "word_count": 4919
+    },
+    {
+      "file": "data/GC-79.md",
+      "case_number": "79",
+      "source_doc_id": "37622",
+      "word_count": 4859
+    },
+    {
+      "file": "data/GC-78.md",
+      "case_number": "78",
+      "source_doc_id": "37612",
+      "word_count": 6598
+    },
+    {
+      "file": "data/GC-37602.md",
+      "case_number": "37602",
+      "source_doc_id": "37602",
+      "word_count": 223
+    },
+    {
+      "file": "data/GC-77.md",
+      "case_number": "77",
+      "source_doc_id": "34342",
+      "word_count": 2393
+    },
+    {
+      "file": "data/GC-76.md",
+      "case_number": "76",
+      "source_doc_id": "34332",
+      "word_count": 2508
+    },
+    {
+      "file": "data/GC-75.md",
+      "case_number": "75",
+      "source_doc_id": "34322",
+      "word_count": 3612
+    },
+    {
+      "file": "data/GC-74.md",
+      "case_number": "74",
+      "source_doc_id": "34312",
+      "word_count": 4545
+    },
+    {
+      "file": "data/GC-73.md",
+      "case_number": "73",
+      "source_doc_id": "34302",
+      "word_count": 1704
+    },
+    {
+      "file": "data/GC-72.md",
+      "case_number": "72",
+      "source_doc_id": "34292",
+      "word_count": 2476
+    },
+    {
+      "file": "data/GC-71.md",
+      "case_number": "71",
+      "source_doc_id": "34282",
+      "word_count": 1811
+    },
+    {
+      "file": "data/GC-70.md",
+      "case_number": "70",
+      "source_doc_id": "34272",
+      "word_count": 3137
+    },
+    {
+      "file": "data/GC-34262.md",
+      "case_number": "34262",
+      "source_doc_id": "34262",
+      "word_count": 195
+    },
+    {
+      "file": "data/GC-69.md",
+      "case_number": "69",
+      "source_doc_id": "27851",
+      "word_count": 2462
+    },
+    {
+      "file": "data/GC-68.md",
+      "case_number": "68",
+      "source_doc_id": "27841",
+      "word_count": 9665
+    },
+    {
+      "file": "data/GC-67.md",
+      "case_number": "67",
+      "source_doc_id": "27831",
+      "word_count": 2692
+    },
+    {
+      "file": "data/GC-66.md",
+      "case_number": "66",
+      "source_doc_id": "27821",
+      "word_count": 2113
+    },
+    {
+      "file": "data/GC-65.md",
+      "case_number": "65",
+      "source_doc_id": "27811",
+      "word_count": 1876
+    },
+    {
+      "file": "data/GC-27801.md",
+      "case_number": "27801",
+      "source_doc_id": "27801",
+      "word_count": 194
+    },
+    {
+      "file": "data/GC-64.md",
+      "case_number": "64",
+      "source_doc_id": "27571",
+      "word_count": 1771
+    },
+    {
+      "file": "data/GC-63.md",
+      "case_number": "63",
+      "source_doc_id": "27561",
+      "word_count": 1269
+    },
+    {
+      "file": "data/GC-62.md",
+      "case_number": "62",
+      "source_doc_id": "27551",
+      "word_count": 1911
+    },
+    {
+      "file": "data/GC-61.md",
+      "case_number": "61",
+      "source_doc_id": "27541",
+      "word_count": 4319
+    },
+    {
+      "file": "data/GC-23101.md",
+      "case_number": "23101",
+      "source_doc_id": "23101",
+      "word_count": 9458
+    },
+    {
+      "file": "data/GC-21731.md",
+      "case_number": "21731",
+      "source_doc_id": "21731",
+      "word_count": 11422
+    },
+    {
+      "file": "data/GC-60.md",
+      "case_number": "60",
+      "source_doc_id": "27531",
+      "word_count": 2992
+    },
+    {
+      "file": "data/GC-59.md",
+      "case_number": "59",
+      "source_doc_id": "27521",
+      "word_count": 2398
+    },
+    {
+      "file": "data/GC-58.md",
+      "case_number": "58",
+      "source_doc_id": "27511",
+      "word_count": 3249
+    },
+    {
+      "file": "data/GC-57.md",
+      "case_number": "57",
+      "source_doc_id": "27501",
+      "word_count": 2588
+    },
+    {
+      "file": "data/GC-56.md",
+      "case_number": "56",
+      "source_doc_id": "16098",
+      "word_count": 1849
+    },
+    {
+      "file": "data/GC-55.md",
+      "case_number": "55",
+      "source_doc_id": "16097",
+      "word_count": 2248
+    },
+    {
+      "file": "data/GC-54.md",
+      "case_number": "54",
+      "source_doc_id": "16096",
+      "word_count": 3547
+    },
+    {
+      "file": "data/GC-53.md",
+      "case_number": "53",
+      "source_doc_id": "16095",
+      "word_count": 3790
+    },
+    {
+      "file": "data/GC-16094.md",
+      "case_number": "16094",
+      "source_doc_id": "16094",
+      "word_count": 212
+    },
+    {
+      "file": "data/GC-14240.md",
+      "case_number": "14240",
+      "source_doc_id": "14240",
+      "word_count": 277
+    },
+    {
+      "file": "data/GC-52.md",
+      "case_number": "52",
+      "source_doc_id": "14250",
+      "word_count": 4449
+    },
+    {
+      "file": "data/GC-51.md",
+      "case_number": "51",
+      "source_doc_id": "14249",
+      "word_count": 4248
+    },
+    {
+      "file": "data/GC-50.md",
+      "case_number": "50",
+      "source_doc_id": "14248",
+      "word_count": 2390
+    },
+    {
+      "file": "data/GC-49.md",
+      "case_number": "49",
+      "source_doc_id": "14247",
+      "word_count": 3653
+    },
+    {
+      "file": "data/GC-48.md",
+      "case_number": "48",
+      "source_doc_id": "14246",
+      "word_count": 3443
+    },
+    {
+      "file": "data/GC-47.md",
+      "case_number": "47",
+      "source_doc_id": "14245",
+      "word_count": 5031
+    },
+    {
+      "file": "data/GC-46.md",
+      "case_number": "46",
+      "source_doc_id": "14244",
+      "word_count": 4794
+    },
+    {
+      "file": "data/GC-13221.md",
+      "case_number": "13221",
+      "source_doc_id": "13221",
+      "word_count": 435
+    },
+    {
+      "file": "data/GC-13235.md",
+      "case_number": "13235",
+      "source_doc_id": "13235",
+      "word_count": 368
+    },
+    {
+      "file": "data/GC-44.md",
+      "case_number": "44",
+      "source_doc_id": "13229",
+      "word_count": 3212
+    },
+    {
+      "file": "data/GC-43.md",
+      "case_number": "43",
+      "source_doc_id": "13227",
+      "word_count": 2912
+    },
+    {
+      "file": "data/GC-42.md",
+      "case_number": "42",
+      "source_doc_id": "13226",
+      "word_count": 2048
+    },
+    {
+      "file": "data/GC-41.md",
+      "case_number": "41",
+      "source_doc_id": "13225",
+      "word_count": 1564
+    },
+    {
+      "file": "data/GC-39.md",
+      "case_number": "39",
+      "source_doc_id": "13223",
+      "word_count": 2519
+    },
+    {
+      "file": "data/GC-38.md",
+      "case_number": "38",
+      "source_doc_id": "13222",
+      "word_count": 2639
+    },
+    {
+      "file": "data/GC-37.md",
+      "case_number": "37",
+      "source_doc_id": "13234",
+      "word_count": 2726
+    },
+    {
+      "file": "data/GC-36.md",
+      "case_number": "36",
+      "source_doc_id": "13233",
+      "word_count": 1713
+    },
+    {
+      "file": "data/GC-35.md",
+      "case_number": "35",
+      "source_doc_id": "13232",
+      "word_count": 3657
+    },
+    {
+      "file": "data/GC-34.md",
+      "case_number": "34",
+      "source_doc_id": "13231",
+      "word_count": 2767
+    },
+    {
+      "file": "data/GC-33.md",
+      "case_number": "33",
+      "source_doc_id": "13230",
+      "word_count": 4645
+    },
+    {
+      "file": "data/GC-32.md",
+      "case_number": "32",
+      "source_doc_id": "13228",
+      "word_count": 2062
+    },
+    {
+      "file": "data/GC-40.md",
+      "case_number": "40",
+      "source_doc_id": "13224",
+      "word_count": 2647
+    },
+    {
+      "file": "data/GC-6571.md",
+      "case_number": "6571",
+      "source_doc_id": "6571",
+      "word_count": 320
+    },
+    {
+      "file": "data/GC-31.md",
+      "case_number": "31",
+      "source_doc_id": "13350",
+      "word_count": 1820
+    },
+    {
+      "file": "data/GC-30.md",
+      "case_number": "30",
+      "source_doc_id": "13347",
+      "word_count": 7135
+    },
+    {
+      "file": "data/GC-29.md",
+      "case_number": "29",
+      "source_doc_id": "13345",
+      "word_count": 2688
+    },
+    {
+      "file": "data/GC-28.md",
+      "case_number": "28",
+      "source_doc_id": "13344",
+      "word_count": 1009
+    },
+    {
+      "file": "data/GC-27.md",
+      "case_number": "27",
+      "source_doc_id": "13333",
+      "word_count": 2360
+    },
+    {
+      "file": "data/GC-13325.md",
+      "case_number": "13325",
+      "source_doc_id": "13325",
+      "word_count": 322
+    },
+    {
+      "file": "data/GC-26.md",
+      "case_number": "26",
+      "source_doc_id": "13330",
+      "word_count": 2028
+    },
+    {
+      "file": "data/GC-25.md",
+      "case_number": "25",
+      "source_doc_id": "13329",
+      "word_count": 1373
+    },
+    {
+      "file": "data/GC-24.md",
+      "case_number": "24",
+      "source_doc_id": "13327",
+      "word_count": 2586
+    },
+    {
+      "file": "data/GC-23.md",
+      "case_number": "23",
+      "source_doc_id": "13326",
+      "word_count": 1570
+    },
+    {
+      "file": "data/GC-13352.md",
+      "case_number": "13352",
+      "source_doc_id": "13352",
+      "word_count": 399
+    },
+    {
+      "file": "data/GC-22.md",
+      "case_number": "22",
+      "source_doc_id": "6006",
+      "word_count": 1116
+    },
+    {
+      "file": "data/GC-21.md",
+      "case_number": "21",
+      "source_doc_id": "6005",
+      "word_count": 1473
+    },
+    {
+      "file": "data/GC-20.md",
+      "case_number": "20",
+      "source_doc_id": "6004",
+      "word_count": 2783
+    },
+    {
+      "file": "data/GC-19.md",
+      "case_number": "19",
+      "source_doc_id": "6001",
+      "word_count": 2092
+    },
+    {
+      "file": "data/GC-18.md",
+      "case_number": "18",
+      "source_doc_id": "6002",
+      "word_count": 1174
+    },
+    {
+      "file": "data/GC-17.md",
+      "case_number": "17",
+      "source_doc_id": "6003",
+      "word_count": 1856
+    },
+    {
+      "file": "data/GC-13318.md",
+      "case_number": "13318",
+      "source_doc_id": "13318",
+      "word_count": 270
+    },
+    {
+      "file": "data/GC-16.md",
+      "case_number": "16",
+      "source_doc_id": "13324",
+      "word_count": 2515
+    },
+    {
+      "file": "data/GC-15.md",
+      "case_number": "15",
+      "source_doc_id": "13321",
+      "word_count": 2968
+    },
+    {
+      "file": "data/GC-14.md",
+      "case_number": "14",
+      "source_doc_id": "13320",
+      "word_count": 848
+    },
+    {
+      "file": "data/GC-13.md",
+      "case_number": "13",
+      "source_doc_id": "13319",
+      "word_count": 1770
+    },
+    {
+      "file": "data/GC-13305.md",
+      "case_number": "13305",
+      "source_doc_id": "13305",
+      "word_count": 256
+    },
+    {
+      "file": "data/GC-12.md",
+      "case_number": "12",
+      "source_doc_id": "13317",
+      "word_count": 1489
+    },
+    {
+      "file": "data/GC-11.md",
+      "case_number": "11",
+      "source_doc_id": "13308",
+      "word_count": 2972
+    },
+    {
+      "file": "data/GC-10.md",
+      "case_number": "10",
+      "source_doc_id": "13307",
+      "word_count": 1615
+    },
+    {
+      "file": "data/GC-9.md",
+      "case_number": "9",
+      "source_doc_id": "13306",
+      "word_count": 1796
+    },
+    {
+      "file": "data/GC-8.md",
+      "case_number": "8",
+      "source_doc_id": "4221",
+      "word_count": 2339
+    },
+    {
+      "file": "data/GC-7.md",
+      "case_number": "7",
+      "source_doc_id": "4220",
+      "word_count": 1333
+    },
+    {
+      "file": "data/GC-6.md",
+      "case_number": "6",
+      "source_doc_id": "4219",
+      "word_count": 1992
+    },
+    {
+      "file": "data/GC-5.md",
+      "case_number": "5",
+      "source_doc_id": "4218",
+      "word_count": 2507
+    },
+    {
+      "file": "data/GC-4213.md",
+      "case_number": "4213",
+      "source_doc_id": "4213",
+      "word_count": 1679
+    },
+    {
+      "file": "data/GC-4.md",
+      "case_number": "4",
+      "source_doc_id": "4217",
+      "word_count": 1163
+    },
+    {
+      "file": "data/GC-3.md",
+      "case_number": "3",
+      "source_doc_id": "4216",
+      "word_count": 2813
+    },
+    {
+      "file": "data/GC-2.md",
+      "case_number": "2",
+      "source_doc_id": "4215",
+      "word_count": 1144
+    },
+    {
+      "file": "data/GC-1.md",
+      "case_number": "1",
+      "source_doc_id": "4214",
+      "word_count": 1587
+    }
+  ]
+}
