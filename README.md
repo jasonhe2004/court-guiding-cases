@@ -4,7 +4,7 @@
 > <https://www.court.gov.cn/shenpan/gengduo/77.html>
 > **采集节奏**：首次全量 293 篇；此后每 2 个月一次，只采集较上一次新增的案例
 > **交付形态**：每个案例一个独立 Markdown 文件，保留原案例名称，附 YAML Front Matter 元信息
-> **推送目标**：<https://github.com/jasonhe2004>
+> **推送目标**：<https://github.com/jasonhe2004/court-guiding-cases>（法院指导性案例集）
 
 ---
 
@@ -135,21 +135,23 @@ python3 scripts/to_markdown.py
 
 | 项目 | 规则 |
 | --- | --- |
-| **目标** | GitHub 账号 <https://github.com/jasonhe2004> 下的本项目仓库 |
+| **目标** | <https://github.com/jasonhe2004/court-guiding-cases>，仓库名称「法院指导性案例集」 |
 | **时机** | 每次采集并转存完成后提交并推送：首次全量一次；此后每 2 个月增量采集后各一次 |
 | **入库内容** | `README.md`、`.gitignore`、`scripts/`、`data/`、`reports/manifest.json`（增量基线）、`reports/validation.json` |
 | **不入库内容** | `raw/` 详情页原始 HTML（体积较大、可由 `collect.py` 复现），由 `.gitignore` 排除 |
 
-配置远端并提交推送（`<仓库名>` 以该账号下实际建仓结果为准）：
+**命名约定**：GitHub 仓库名仅允许 ASCII 字母、数字及 `.`、`-`、`_`（不超过 100 字符），中文「法院指导性案例集」不能直接作为 URL 中的仓库名。因此仓库名采用 `court-guiding-cases`（与本地目录一致，当前未被占用），中文名称「法院指导性案例集」写入仓库 Description 描述字段。
+
+配置远端并提交推送：
 
 ```bash
-git remote add origin https://github.com/jasonhe2004/<仓库名>.git
+git remote add origin https://github.com/jasonhe2004/court-guiding-cases.git
 git add -A
 git commit -m "chore: 指导案例增量采集 YYYY-MM"
 git push -u origin main
 ```
 
-凭据使用具备 `repo` 权限的 GitHub Personal Access Token 或已配置的凭据助手；**令牌不得写入 README、脚本或任何入库文件**。因 `reports/manifest.json` 是增量判定基线，推送时必须随提交一并入库，否则下次增量会退化为全量抓取。
+凭据使用具备 `repo` 权限的 GitHub Personal Access Token 或已配置的凭据助手；**令牌不得写入 README、脚本或任何入库文件**。令牌申请入口：GitHub 头像 → Settings → Developer settings → Personal access tokens → Tokens (classic) → Generate new token (classic)，勾选 `repo` scope，官方说明见 <https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens>。因 `reports/manifest.json` 是增量判定基线，推送时必须随提交一并入库，否则下次增量会退化为全量抓取。
 
 ---
 
