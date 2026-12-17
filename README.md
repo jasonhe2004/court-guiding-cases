@@ -4,6 +4,7 @@
 > <https://www.court.gov.cn/shenpan/gengduo/77.html>
 > **采集节奏**：首次全量 293 篇；此后每 2 个月一次，只采集较上一次新增的案例
 > **交付形态**：每个案例一个独立 Markdown 文件，保留原案例名称，附 YAML Front Matter 元信息
+> **推送目标**：<https://github.com/jasonhe2004>
 
 ---
 
@@ -128,7 +129,31 @@ python3 scripts/to_markdown.py
 
 ---
 
-## 五、目录结构与复现
+## 五、仓库推送规则
+
+**本采集规则的数据与规则文件统一推送到 <https://github.com/jasonhe2004>。**
+
+| 项目 | 规则 |
+| --- | --- |
+| **目标** | GitHub 账号 <https://github.com/jasonhe2004> 下的本项目仓库 |
+| **时机** | 每次采集并转存完成后提交并推送：首次全量一次；此后每 2 个月增量采集后各一次 |
+| **入库内容** | `README.md`、`.gitignore`、`scripts/`、`data/`、`reports/manifest.json`（增量基线）、`reports/validation.json` |
+| **不入库内容** | `raw/` 详情页原始 HTML（体积较大、可由 `collect.py` 复现），由 `.gitignore` 排除 |
+
+配置远端并提交推送（`<仓库名>` 以该账号下实际建仓结果为准）：
+
+```bash
+git remote add origin https://github.com/jasonhe2004/<仓库名>.git
+git add -A
+git commit -m "chore: 指导案例增量采集 YYYY-MM"
+git push -u origin main
+```
+
+凭据使用具备 `repo` 权限的 GitHub Personal Access Token 或已配置的凭据助手；**令牌不得写入 README、脚本或任何入库文件**。因 `reports/manifest.json` 是增量判定基线，推送时必须随提交一并入库，否则下次增量会退化为全量抓取。
+
+---
+
+## 六、目录结构与复现
 
 ```
 court-guiding-cases/
