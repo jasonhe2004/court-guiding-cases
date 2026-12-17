@@ -131,7 +131,7 @@ python3 scripts/to_markdown.py
 
 ## 五、仓库推送规则
 
-**本采集规则的数据与规则文件统一推送到 <https://github.com/jasonhe2004>。**
+**本采集规则的数据与规则文件统一推送到 <https://github.com/jasonhe2004/court-guiding-cases>（法院指导性案例集）。**
 
 | 项目 | 规则 |
 | --- | --- |
